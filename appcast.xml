@@ -4,6 +4,30 @@
         <title>Wonderful Notch</title>
         <!-- items -->
         <item>
+            <title>1.0 (6)</title>
+            <pubDate>Wed, 16 Dec 2026 15:29:40 +0000</pubDate>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<ul>
+  <li>Alertes façon Siri : le contenu des alertes sort dans une bulle détachée sous l'encoche, avec une lueur colorée à l'ouverture (Réglages › Alertes) / Siri-style alerts: alert content pops out in a detached bubble below the notch, with a colorful glow when it opens (Settings › Alerts)</li>
+  <li>Volume sonore dans les ailes, à la place de l'indicateur de macOS : pourcentage, barre réglable et choix de la sortie d'un clic / Sound volume in the wings, replacing the macOS indicator: percentage, adjustable bar and one-click output switching</li>
+  <li>Alerte à la connexion et à l'éjection d'un volume : nom, type et espace libre, un clic l'ouvre dans le Finder / Alert when a volume is connected or ejected: name, type and free space, click to open it in Finder</li>
+  <li>Le minuteur sonne à la fin, avec +1 min, +5 min ou Arrêter et le temps dépassé / The timer now rings when it ends, with +1 min, +5 min or Stop and the overtime shown</li>
+  <li>Nouveau module Batteries : le Mac et les appareils Bluetooth, aussi dans l'aperçu au survol (option) / New Batteries module: your Mac and Bluetooth devices, also in the hover preview (optional)</li>
+  <li>Batterie des appareils Bluetooth dans l'alerte de connexion, en jauges façon iPhone (AirPods : écouteurs et boîtier) / Bluetooth device battery in the connection alert, with iPhone-style gauges (AirPods: earbuds and case)</li>
+  <li>Nouveau module Apps favorites : vos apps à portée de clic sur le tableau de bord / New Favorite Apps module: your apps one click away on the dashboard</li>
+  <li>Apparence Liquid Glass du panneau sur macOS 26 (option) / Liquid Glass panel appearance on macOS 26 (optional)</li>
+  <li>Moniteur d'activité : quitter une app d'un clic sur son icône / Activity: quit an app by clicking its icon</li>
+  <li>Raccourci clavier global pour prélever une couleur avec la pipette / Global keyboard shortcut to pick a color with the color picker</li>
+  <li>Ailes : icônes des activités en cours en taille normale, tailles des ailes animées en douceur / Wings: ongoing activity icons at full size, wing size changes smoothly animated</li>
+  <li>Corrections : l'aperçu caméra revient à chaque ouverture, l'alerte Bluetooth ne bloque plus l'app au démarrage, moins de mémoire pour la page Horloge, formats de la pipette lisibles en mode clair / Fixes: the camera preview now comes back every time, the Bluetooth alert no longer blocks the app at launch, less memory used by the Clock page, color picker formats readable in light mode</li>
+</ul>
+            ]]></description>
+            <enclosure url="https://github.com/jojoyel/wonderful-notch-releases/releases/download/v1.0-6/WonderfulNotch-1.0-6.dmg" type="application/octet-stream" sparkle:edSignature="yQb54RU2FNGBR8QNex9tIQewcfXaia7hHncqjLYm2Jr57LxAUSEBTW7mj4JAPPLOWzp7kRKmn7xb800n60jZDQ==" length="5550401" />
+        </item>
+        <item>
             <title>0.10 (5)</title>
             <pubDate>Tue, 24 Nov 2026 10:07:30 +0000</pubDate>
             <sparkle:version>5</sparkle:version>
